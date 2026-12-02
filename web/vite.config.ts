@@ -1,11 +1,16 @@
 import { defineConfig } from "vite";
 import vinext from "vinext";
 import { cloudflare } from "@cloudflare/vite-plugin";
+import { responseStoreAdapter } from "@vinext/cloudflare/cache/response-store-adapter";
+import { responseStoreServiceBinding } from "./cloudflare.config";
 
 export default defineConfig({
   plugins: [
-    vinext(),
+    vinext({
+      cache: responseStoreAdapter(),
+    }),
     cloudflare({
+      auxiliaryWorkers: [{ config: responseStoreServiceBinding }],
       viteEnvironment: {
         name: "rsc",
         childEnvironments: ["ssr"],

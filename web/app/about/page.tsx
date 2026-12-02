@@ -148,12 +148,12 @@ export default function AboutPage() {
         {/* Server Costs & Ko-fi Support Box */}
         <div className="p-6 rounded-2xl bg-gradient-to-r from-slate-900/90 via-[#0A0E1A] to-[#070A13] border border-[#00E5FF]/30 space-y-3">
           <div className="flex items-center gap-2 text-white font-bold text-sm">
-            <span>☕ Υποστήριξη των Εξόδων Φιλοξενίας (Vercel Pro)</span>
+            <span>☕ Υποστήριξη των Εξόδων Φιλοξενίας (Cloudflare)</span>
           </div>
           <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
             Μέσα σε μία μόλις εβδομάδα, η πλατφόρμα ξεπέρασε τις <strong>100.000 προβολές σελίδων</strong>! 
             Για να αντέξει το σύστημα αυτόν τον τεράστιο όγκο επισκεπτών χωρίς διακοπές, αναβάθμισα την υποδομή σε 
-            <strong> Vercel Pro</strong> με δικά μου έξοδα.
+            <strong> Cloudflare</strong> με δικά μου έξοδα.
           </p>
           <p className="text-xs text-slate-400 leading-relaxed">
             Η εφαρμογή θα παραμείνει <strong>100% ανοιχτή και δωρεάν για όλους</strong>. 

@@ -5,6 +5,9 @@ export default defineConfig({
     name: "asepanalytics",
     entrypoint: "vinext/server/fetch-handler",
     compatibilityDate: "2026-11-15",
+    exports: {
+      CacheMetadata: { type: "durable-object", state: "deleted" },
+    },
     observability: {
       enabled: true,
       logs: {
